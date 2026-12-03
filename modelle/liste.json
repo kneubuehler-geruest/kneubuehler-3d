@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "stand": "01.12.2026 06:53",
+  "stand": "03.12.2026 13:24",
   "modelle": [
     {
       "v": 2,
@@ -39,6 +39,21 @@
       "erstellt": "29.10.2026 16:43",
       "projekt": "aa6b1fba2ee480107cdb1eeb",
       "meta": "kjg9X7sy/b7YlLcMWRMd54jbsF7KpYCopZI83y9PsnhG9SSV87J6M3REUzRO6S3FmRzTjmVig5o3/p/o1FKsQ/tTp+7zde2B3vSuZuwnnHowbgKwJIKSBD3l1ttVJahRdZjWH8eRjn2iXoMTcQ9Z/ee5gRoAgz9f5D95OZaVRASxG5WSGj0zTqAeQPkiTOnE1mMyb9DfgiAVH6AgLw0Vbc0vQz0cN1YI"
+    },
+    {
+      "v": 2,
+      "id": "d911638efd1cc380",
+      "datei": "d911638efd1cc380.kg3d",
+      "groesse": 3113239,
+      "erstellt": "03.12.2026 12:02",
+      "projekt": "f44b188314513f4883e1ef16",
+      "meta": "wWvg4+ZewJSt4l7UyjVQ4Jp1P/zUg38IPFxcOJxvpb7msLm5AvAwJdt+B3zVgrSPZX67WhX/9w+UXuDe6EQamuB43FXMC9XN5dwDxtZaYBum7gScw+HuGAbqEAOUDnON+nxjE7xkb25IZ/P70s0ub9nyWSJAIsmjk3SJMZPbWhWXzcxN+wOoFYNIwRpCzlznFv6oH+aqG53BXPUtI4R+Nj4MeEtIDg958AO8NOAPdTmTHGMjZrESpV9zCTSKcpf4FRA7aa3mqq0mdGx2h4JvpEMvHOzE",
+      "zugriff": [
+        {
+          "w": "Bo6lzI3aEWVDzCqTJjTzaO5TL5TLeu1AIMhh9mJT2cw=",
+          "t": "TNKv9JqZo6LVNPS7RvbJcw=="
+        }
+      ]
     }
   ]
 }
